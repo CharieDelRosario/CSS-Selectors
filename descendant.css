@@ -1,0 +1,19 @@
+body{
+    background-color: antiquewhite;
+}
+div ol{
+    padding-left: 40%;
+    background-color: aqua;
+    color: black;
+}
+div ol h3{
+    color: blue;
+}
+div ul{
+    padding-left: 40%;
+    background-color: darkcyan;
+    color: pink;
+}
+div ul h3{
+    color: rgb(239, 244, 246);
+}

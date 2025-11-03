@@ -1,0 +1,14 @@
+body{
+    background-color: darkblue;
+
+}
+.why{
+    padding-left:40%;
+    background-color: rgb(16, 57, 43);
+    color: yellow;
+}
+.reasons{
+     padding-left:40%;
+    background-color:darkred;
+    color:pink;
+}
